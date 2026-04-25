@@ -1,0 +1,10 @@
+{
+  "lr_cv_mean": 0.797,
+  "lr_cv_std": 0.035,
+  "rf_cv_mean": 0.775,
+  "rf_cv_std": 0.043,
+  "lr_test_auc": 0.785,
+  "rf_test_auc": 0.777,
+  "winner": "Logistic Regression",
+  "winner_reason": "Higher AUC and recall on at-risk class"
+}
